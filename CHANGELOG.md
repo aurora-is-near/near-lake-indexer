@@ -1,5 +1,8 @@
 # Changelog
 
+# 1.0.0-2.15.0
+* chore: bump nearcore to 2.15.0
+
 # 1.0.0-2.15.0-rc.1
 * chore: bump nearcore to 2.15.0-rc.1
 
