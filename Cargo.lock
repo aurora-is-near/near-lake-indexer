@@ -258,7 +258,7 @@ version = "0.28.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "07a9b245ba0739fc90935094c29adbaee3f977218b5fb95e822e261cda7f56a3"
 dependencies = [
- "http 1.6.0",
+ "http",
  "log",
  "native-tls",
  "serde",
@@ -274,9 +274,9 @@ checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
 
 [[package]]
 name = "aws-config"
-version = "1.13.4"
+version = "1.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dc9f8505240e2371ce912cb5b0c5f99754f32ba7187b77c6c6ba74b56f97f4fa"
+checksum = "86856edf80d4bea9dbc2bd92da89fc2dbdf5f67d2cb2cd365f62da9bc15c71e9"
 dependencies = [
  "aws-credential-types",
  "aws-runtime",
@@ -294,7 +294,7 @@ dependencies = [
  "bytes",
  "fastrand",
  "hex",
- "http 1.6.0",
+ "http",
  "sha1 0.10.7",
  "time",
  "tokio",
@@ -305,9 +305,9 @@ dependencies = [
 
 [[package]]
 name = "aws-credential-types"
-version = "1.3.1"
+version = "1.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "576e8da35751dc85409ec1cd15999f692c277a1fbe9336780fe6f15e49dd637d"
+checksum = "d13ca97060325a6f08feaad87d4a65c850192fd7b10372cd1f79d1f7d5a569e5"
 dependencies = [
  "aws-smithy-async",
  "aws-smithy-runtime-api",
@@ -367,9 +367,9 @@ dependencies = [
 
 [[package]]
 name = "aws-runtime"
-version = "1.10.4"
+version = "1.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "de8930c11353c72ae54aa24dc94d692df74d59814839cbaf8069d63dbcb4c519"
+checksum = "6e19a9e6a500fd13da1d4393b018b22d499c49fa5cff09bd03499f603840d442"
 dependencies = [
  "aws-credential-types",
  "aws-sigv4",
@@ -383,8 +383,8 @@ dependencies = [
  "bytes",
  "bytes-utils",
  "fastrand",
- "http 1.6.0",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "percent-encoding",
  "pin-project-lite",
  "tracing",
@@ -393,9 +393,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-s3"
-version = "1.163.0"
+version = "1.164.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e9765cbe48081570df401ebc65cae8a9e32912fac5f4cf3c6bdb2547b8ecb62c"
+checksum = "3de5da4a69e5e11fe26283ea9059d183abf8211e848ba3a22e8c17f7434868f9"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -417,8 +417,8 @@ dependencies = [
  "fastrand",
  "hex",
  "hmac 0.13.0",
- "http 1.6.0",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "lru 0.18.5",
  "percent-encoding",
  "regex-lite",
@@ -429,9 +429,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-sso"
-version = "1.123.0"
+version = "1.124.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "079bf718682e4f41ccb38b3a7e0817bfea9f290cb3d7d9aa780c633fc984d53d"
+checksum = "4e8838494e36d156ee92a5d0fdeade3f583cc6a4ad8fd1c5079e9623b62317be"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -445,18 +445,16 @@ dependencies = [
  "aws-smithy-schema",
  "aws-smithy-types",
  "aws-types",
- "bytes",
  "fastrand",
- "http 1.6.0",
  "regex-lite",
  "tracing",
 ]
 
 [[package]]
 name = "aws-sdk-ssooidc"
-version = "1.125.0"
+version = "1.126.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "74311f2de3e5f8559a419eb82edc4f533a3d81a94e170f78cc471f5059fbb286"
+checksum = "88bb47d15168a628e753804e3a24f58df3049e32d1f7f18c5bb094c0d9c13fc6"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -477,9 +475,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-sts"
-version = "1.130.0"
+version = "1.132.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a08c6cd0304172f42fcfd618a606f26fd00bd6cab248bc22a492f6c821b31dd1"
+checksum = "f4c2bb966886d17587229c082020aac2327a8ae8565c425803e2ed5d3a4f8dc4"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -496,16 +494,16 @@ dependencies = [
  "aws-smithy-xml",
  "aws-types",
  "fastrand",
- "http 1.6.0",
+ "http",
  "regex-lite",
  "tracing",
 ]
 
 [[package]]
 name = "aws-sigv4"
-version = "1.6.6"
+version = "1.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6c5aa04c533733a77879294f1854c27b3715cc50ea71756d1f6a958702b1a9fb"
+checksum = "662b23f91d63437d26325d075a7415106cc5d92f5ae9a0352bbf76bf72dfd73c"
 dependencies = [
  "aws-credential-types",
  "aws-smithy-eventstream",
@@ -518,7 +516,7 @@ dependencies = [
  "form_urlencoded",
  "hex",
  "hmac 0.13.0",
- "http 1.6.0",
+ "http",
  "p256",
  "percent-encoding",
  "sha2 0.11.3",
@@ -541,17 +539,17 @@ dependencies = [
 
 [[package]]
 name = "aws-smithy-checksums"
-version = "0.65.1"
+version = "0.65.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ab2f2d12a431aab3703d55277278bad45f02208569b11506220b95fdc1ef0507"
+checksum = "849385d8585731398fd5098a6fce07b0b22a6c82659ba6ba125ed85d93d508e1"
 dependencies = [
  "aws-smithy-http",
  "aws-smithy-types",
  "bytes",
  "crc-fast",
  "hex",
- "http 1.6.0",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "http-body-util",
  "md-5 0.11.0",
  "pin-project-lite",
@@ -584,8 +582,8 @@ dependencies = [
  "bytes-utils",
  "futures-core",
  "futures-util",
- "http 1.6.0",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "http-body-util",
  "percent-encoding",
  "pin-project-lite",
@@ -594,39 +592,33 @@ dependencies = [
 
 [[package]]
 name = "aws-smithy-http-client"
-version = "1.5.3"
+version = "1.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "203e36a754ced29dab0d710dab8c4fecf181d78f229e90fa6e75c6406ecb55a3"
+checksum = "0e8d58c3b0b6428d32677f044970515b266fe2785a818ac0f1923d63a603fe9a"
 dependencies = [
  "aws-smithy-async",
  "aws-smithy-runtime-api",
  "aws-smithy-types",
- "h2 0.3.27",
- "h2 0.4.21",
- "http 0.2.12",
- "http 1.6.0",
- "http-body 0.4.6",
- "hyper 0.14.32",
- "hyper 1.13.0",
- "hyper-rustls 0.24.2",
- "hyper-rustls 0.27.10",
+ "h2",
+ "http",
+ "hyper",
+ "hyper-rustls",
  "hyper-util",
  "pin-project-lite",
- "rustls 0.21.12",
- "rustls 0.23.48",
+ "rustls",
  "rustls-native-certs",
  "rustls-pki-types",
  "tokio",
- "tokio-rustls 0.26.6",
+ "tokio-rustls",
  "tower",
  "tracing",
 ]
 
 [[package]]
 name = "aws-smithy-json"
-version = "0.65.1"
+version = "0.65.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b45f9fc77ffe92c92c341165a01a565bd30c39ecf5aa8c0719b41719009604f9"
+checksum = "caaaa5586fea705e8a3991d099a1af2c460bae77421f56c8c3416361de8de983"
 dependencies = [
  "aws-smithy-runtime-api",
  "aws-smithy-schema",
@@ -646,9 +638,9 @@ dependencies = [
 
 [[package]]
 name = "aws-smithy-query"
-version = "0.64.0"
+version = "0.64.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "165f6265342a313ad6f7a1ac17a0cdba30c522039d3f41d8d6871ce8a2b34ecd"
+checksum = "7c072afe2ac571725f9b43506c5ffbb80af420568f19d886af626b5532c860bb"
 dependencies = [
  "aws-smithy-runtime-api",
  "aws-smithy-schema",
@@ -659,9 +651,9 @@ dependencies = [
 
 [[package]]
 name = "aws-smithy-runtime"
-version = "1.16.4"
+version = "1.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7ed38b842f93dd8220cc8816750c72ce914b22c6eb3df02beb9632333ccb366d"
+checksum = "cf738cff98d05f8f26714c6a42d09e44ff60b9c050cedcf2150c5039263474ea"
 dependencies = [
  "aws-smithy-async",
  "aws-smithy-http",
@@ -672,8 +664,8 @@ dependencies = [
  "aws-smithy-types",
  "bytes",
  "fastrand",
- "http 1.6.0",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "http-body-util",
  "pin-project-lite",
  "tokio",
@@ -682,16 +674,15 @@ dependencies = [
 
 [[package]]
 name = "aws-smithy-runtime-api"
-version = "1.22.1"
+version = "1.22.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "20b0ce5fd8f8ec576f6737cf9a3a02172fddad2b90b8874577a4647fab11425c"
+checksum = "3929e35cba9b94cb64a97201dfa553c9e9f6660d2124d51e0e4f16d7e828bf3a"
 dependencies = [
  "aws-smithy-async",
  "aws-smithy-runtime-api-macros",
  "aws-smithy-types",
  "bytes",
- "http 0.2.12",
- "http 1.6.0",
+ "http",
  "pin-project-lite",
  "tokio",
  "tracing",
@@ -711,30 +702,29 @@ dependencies = [
 
 [[package]]
 name = "aws-smithy-schema"
-version = "1.2.0"
+version = "1.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f7ef30d39e131651359b60a1c560de9a9502a4c3754172ab2d6e8734fe21bcba"
+checksum = "896a7548c96117e20aa11e505f9c3942496d24bc6e9e07aec6c4ce43c3f360d1"
 dependencies = [
  "aws-smithy-runtime-api",
  "aws-smithy-types",
- "http 1.6.0",
+ "http",
 ]
 
 [[package]]
 name = "aws-smithy-types"
-version = "1.9.5"
+version = "1.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2085f9721fb3755821f8db7611a67ed15f4d6fdba6785b4db8ed7cd18eebee0f"
+checksum = "f4f15a68c087d4e2337db70fe46101cf578ed2e61944cbd76d51d90ef5ede759"
 dependencies = [
  "base64-simd",
  "bytes",
  "bytes-utils",
  "futures-core",
- "http 0.2.12",
- "http 1.6.0",
- "http-body 0.4.6",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "http-body-util",
+ "indexmap 2.14.2",
  "itoa",
  "pin-project-lite",
  "ryu",
@@ -746,9 +736,9 @@ dependencies = [
 
 [[package]]
 name = "aws-smithy-xml"
-version = "0.64.1"
+version = "0.64.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "590fdc1a70546b2f7f2061c42eaf173fb6f26d935330d069edc04dbd8f01d924"
+checksum = "a7509b4ab7eb1f0e900a03e4acc04f65b2a421be0fc186c1986abfcd7b0f91b4"
 dependencies = [
  "aws-smithy-runtime-api",
  "aws-smithy-schema",
@@ -758,9 +748,9 @@ dependencies = [
 
 [[package]]
 name = "aws-types"
-version = "1.7.0"
+version = "1.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6ba0d970d3947bb064d2ae1d823efa186c1dbde88f88afa8f6549946e5d8deee"
+checksum = "2dfcdb13a8067e5df12559411770b3bda63b202525cd265bdcf5d13ede2ce0a4"
 dependencies = [
  "aws-credential-types",
  "aws-smithy-async",
@@ -782,10 +772,10 @@ dependencies = [
  "bytes",
  "form_urlencoded",
  "futures-util",
- "http 1.6.0",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "http-body-util",
- "hyper 1.13.0",
+ "hyper",
  "hyper-util",
  "itoa",
  "matchit",
@@ -813,8 +803,8 @@ checksum = "08c78f31d7b1291f7ee735c1c6780ccde7785daae9a9206026862dab7d8792d1"
 dependencies = [
  "bytes",
  "futures-core",
- "http 1.6.0",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "http-body-util",
  "mime",
  "pin-project-lite",
@@ -982,18 +972,18 @@ dependencies = [
  "futures-util",
  "hex",
  "home",
- "http 1.6.0",
+ "http",
  "http-body-util",
- "hyper 1.13.0",
+ "hyper",
  "hyper-named-pipe",
- "hyper-rustls 0.27.10",
+ "hyper-rustls",
  "hyper-util",
  "hyperlocal",
  "log",
  "num",
  "pin-project-lite",
  "rand 0.9.5",
- "rustls 0.23.48",
+ "rustls",
  "rustls-native-certs",
  "rustls-pki-types",
  "serde",
@@ -1042,9 +1032,9 @@ dependencies = [
 
 [[package]]
 name = "borsh"
-version = "1.8.1"
+version = "1.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "553c5d846a6ba5150c65e3b1b8ec073bcf1abc20f9b7220de384a4443ea4e20a"
+checksum = "8a1f4a482976d8fcdf7c3077aace5d52caadd1a736cd79dbceeb339a934c6706"
 dependencies = [
  "borsh-derive",
  "bytes",
@@ -1053,9 +1043,9 @@ dependencies = [
 
 [[package]]
 name = "borsh-derive"
-version = "1.8.1"
+version = "1.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "12cdfe656708a01f89b451a7d36466e6fe6c414de0aa18fc54f864f6f9ca9f56"
+checksum = "b1a69e8200f49ed7aa75b19107fae0a78aaf87356cb2383f959e4933a22f44c5"
 dependencies = [
  "once_cell",
  "proc-macro-crate",
@@ -1283,9 +1273,9 @@ checksum = "8f7f11958434c85b6efac08f8299dc08bd263184ce080232e2168940cda4368e"
 
 [[package]]
 name = "combine"
-version = "4.6.9"
+version = "4.6.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4356eba6976435498d05a311ee9fc486da3bc81c200d3f0d7dd9703b41913f92"
+checksum = "4975c25ba6a0c525b83d1595ce81a38c8fdfe494c9d54a16d4b5509c57f8dc22"
 dependencies = [
  "bytes",
  "memchr",
@@ -2119,7 +2109,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ee93edf3c501f0035bbeffeccfed0b79e14c311f12195ec0e661e114a0f60da4"
 dependencies = [
  "portable-atomic",
- "rand 0.10.4",
+ "rand 0.10.5",
  "web-time",
 ]
 
@@ -2400,25 +2390,6 @@ dependencies = [
 
 [[package]]
 name = "h2"
-version = "0.3.27"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0beca50380b1fc32983fc1cb4587bfa4bb9e78fc259aad4a0032d2080309222d"
-dependencies = [
- "bytes",
- "fnv",
- "futures-core",
- "futures-sink",
- "futures-util",
- "http 0.2.12",
- "indexmap 2.14.2",
- "slab",
- "tokio",
- "tokio-util",
- "tracing",
-]
-
-[[package]]
-name = "h2"
 version = "0.4.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b634322c4924093fe6a6e05ecbe5717cd3c6014934455f4ae8e5cf14ba3264a8"
@@ -2428,7 +2399,7 @@ dependencies = [
  "fnv",
  "futures-core",
  "futures-sink",
- "http 1.6.0",
+ "http",
  "indexmap 2.14.2",
  "slab",
  "tokio",
@@ -2534,17 +2505,6 @@ dependencies = [
 
 [[package]]
 name = "http"
-version = "0.2.12"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "601cbb57e577e2f5ef5be8e7b83f0f63994f25aa94d673e54a92d5c516d101f1"
-dependencies = [
- "bytes",
- "fnv",
- "itoa",
-]
-
-[[package]]
-name = "http"
 version = "1.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a07dc2d082802d1782faa5b3c8ac252f3a4fc89f51e76c3f37dc2d1a5b857c05"
@@ -2555,23 +2515,12 @@ dependencies = [
 
 [[package]]
 name = "http-body"
-version = "0.4.6"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7ceab25649e9960c0311ea418d17bee82c0dcec1bd053b5f9a66e265a693bed2"
-dependencies = [
- "bytes",
- "http 0.2.12",
- "pin-project-lite",
-]
-
-[[package]]
-name = "http-body"
 version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ca2a8f2913ee65f60facd6a5905613afaa448497a0230cc41ce022d93290bc2c"
 dependencies = [
  "bytes",
- "http 1.6.0",
+ "http",
 ]
 
 [[package]]
@@ -2582,8 +2531,8 @@ checksum = "23169fe34a5fbcdd3f3862e78fb9b6fccd5f02a6dc6f732547005d45631ce71c"
 dependencies = [
  "bytes",
  "futures-core",
- "http 1.6.0",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "pin-project-lite",
 ]
 
@@ -2618,41 +2567,17 @@ dependencies = [
 
 [[package]]
 name = "hyper"
-version = "0.14.32"
+version = "1.13.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "41dfc780fdec9373c01bae43289ea34c972e40ee3c9f6b3c8801a35f35586ce7"
-dependencies = [
- "bytes",
- "futures-channel",
- "futures-core",
- "futures-util",
- "h2 0.3.27",
- "http 0.2.12",
- "http-body 0.4.6",
- "httparse",
- "httpdate",
- "itoa",
- "pin-project-lite",
- "socket2 0.5.10",
- "tokio",
- "tower-service",
- "tracing",
- "want",
-]
-
-[[package]]
-name = "hyper"
-version = "1.13.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "229c6ff5584df4c6becbfe00567128bac768c8cd32ebc8a8366bd81ed072e8f3"
+checksum = "0b4103e2402359816f712c8d94e2258d6a1af36030e67bdec27448b22526eb0c"
 dependencies = [
  "atomic-waker",
  "bytes",
  "futures-channel",
  "futures-core",
- "h2 0.4.21",
- "http 1.6.0",
- "http-body 1.1.0",
+ "h2",
+ "http",
+ "http-body",
  "httparse",
  "httpdate",
  "itoa",
@@ -2669,7 +2594,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "fab3637d6b04a8037af8a266fdf6cf92ea957e8c53981a2bf6136572531025bf"
 dependencies = [
  "hex",
- "hyper 1.13.0",
+ "hyper",
  "hyper-util",
  "pin-project-lite",
  "tokio",
@@ -2678,32 +2603,17 @@ dependencies = [
 
 [[package]]
 name = "hyper-rustls"
-version = "0.24.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ec3efd23720e2049821a693cbc7e65ea87c72f1c58ff2f9522ff332b1491e590"
-dependencies = [
- "futures-util",
- "http 0.2.12",
- "hyper 0.14.32",
- "log",
- "rustls 0.21.12",
- "tokio",
- "tokio-rustls 0.24.1",
-]
-
-[[package]]
-name = "hyper-rustls"
 version = "0.27.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "dfa8e654703247911e29c23fbeaa261834bd9bb74efba2f9acddc37bfb127f53"
 dependencies = [
- "http 1.6.0",
- "hyper 1.13.0",
+ "http",
+ "hyper",
  "hyper-util",
- "rustls 0.23.48",
+ "rustls",
  "rustls-native-certs",
  "tokio",
- "tokio-rustls 0.26.6",
+ "tokio-rustls",
  "tower-service",
 ]
 
@@ -2713,7 +2623,7 @@ version = "0.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2b90d566bffbce6a75bd8b09a05aa8c2cb1fabb6cb348f8840c9e4c90a0d83b0"
 dependencies = [
- "hyper 1.13.0",
+ "hyper",
  "hyper-util",
  "pin-project-lite",
  "tokio",
@@ -2728,7 +2638,7 @@ checksum = "70206fc6890eaca9fde8a0bf71caa2ddfc9fe045ac9e5c70df101a7dbde866e0"
 dependencies = [
  "bytes",
  "http-body-util",
- "hyper 1.13.0",
+ "hyper",
  "hyper-util",
  "native-tls",
  "tokio",
@@ -2746,15 +2656,15 @@ dependencies = [
  "bytes",
  "futures-channel",
  "futures-util",
- "http 1.6.0",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "httparse",
- "hyper 1.13.0",
+ "hyper",
  "ipnet",
  "libc",
  "percent-encoding",
  "pin-project-lite",
- "socket2 0.6.5",
+ "socket2",
  "system-configuration",
  "tokio",
  "tower-service",
@@ -2770,7 +2680,7 @@ checksum = "986c5ce3b994526b3cd75578e62554abd09f0899d6206de48b3e96ab34ccc8c7"
 dependencies = [
  "hex",
  "http-body-util",
- "hyper 1.13.0",
+ "hyper",
  "hyper-util",
  "pin-project-lite",
  "tokio",
@@ -3041,12 +2951,12 @@ dependencies = [
 
 [[package]]
 name = "jiff"
-version = "1.1.0"
+version = "1.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "379ed44bd4e16d3926160e2b3a78b79ca0952ef5c037f124f554842ba272ef92"
+checksum = "9d5393684dfd5427b4d4082e58d89fcbf1d7ed781ccb099fa4abd2274a77c2ec"
 dependencies = [
- "jiff-core 1.1.0",
- "jiff-static 1.1.0",
+ "jiff-core 1.1.1",
+ "jiff-static 1.1.1",
  "jiff-tzdb-platform 1.0.0",
  "log",
  "portable-atomic",
@@ -3066,9 +2976,9 @@ dependencies = [
 
 [[package]]
 name = "jiff-core"
-version = "1.1.0"
+version = "1.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0df46fc314b4f458aee614afcd8676ed6cb3637413aa359d47d2646cbc038b79"
+checksum = "b1f918f02a7e79250969f68b51dd20caaf737427f9d48d66067690338cbce62c"
 dependencies = [
  "log",
 ]
@@ -3087,11 +2997,11 @@ dependencies = [
 
 [[package]]
 name = "jiff-static"
-version = "1.1.0"
+version = "1.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "27b729c549d3efb5855b3c80b0ee8ee1850d56330a127382fe2760965741c1f3"
+checksum = "b59343d353d716f83000dd6cb7aad197cdb44001e4ada78d71f93d4e57bb851b"
 dependencies = [
- "jiff-core 1.1.0",
+ "jiff-core 1.1.1",
  "proc-macro2",
  "quote",
  "syn 3.0.10",
@@ -3540,8 +3450,8 @@ dependencies = [
 
 [[package]]
 name = "near-async"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "crossbeam-channel",
  "futures",
@@ -3561,8 +3471,8 @@ dependencies = [
 
 [[package]]
 name = "near-async-derive"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3571,8 +3481,8 @@ dependencies = [
 
 [[package]]
 name = "near-cache"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "lru 0.18.5",
  "parking_lot 0.12.5",
@@ -3580,8 +3490,8 @@ dependencies = [
 
 [[package]]
 name = "near-chain"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "anyhow",
  "borsh",
@@ -3625,8 +3535,8 @@ dependencies = [
 
 [[package]]
 name = "near-chain-configs"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "anyhow",
  "bytesize",
@@ -3650,8 +3560,8 @@ dependencies = [
 
 [[package]]
 name = "near-chain-primitives"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "near-crypto",
  "near-primitives",
@@ -3662,8 +3572,8 @@ dependencies = [
 
 [[package]]
 name = "near-chunks"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "itertools 0.14.0",
  "lru 0.18.5",
@@ -3688,8 +3598,8 @@ dependencies = [
 
 [[package]]
 name = "near-chunks-primitives"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "near-chain-primitives",
  "near-primitives",
@@ -3697,8 +3607,8 @@ dependencies = [
 
 [[package]]
 name = "near-client"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "anyhow",
  "borsh",
@@ -3749,8 +3659,8 @@ dependencies = [
 
 [[package]]
 name = "near-client-primitives"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "near-chain-primitives",
  "near-chunks-primitives",
@@ -3765,8 +3675,8 @@ dependencies = [
 
 [[package]]
 name = "near-config-utils"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "anyhow",
  "json_comments",
@@ -3776,8 +3686,8 @@ dependencies = [
 
 [[package]]
 name = "near-crypto"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "aws-lc-rs",
  "blake2",
@@ -3803,8 +3713,8 @@ dependencies = [
 
 [[package]]
 name = "near-dyn-configs"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "anyhow",
  "near-chain-configs",
@@ -3818,8 +3728,8 @@ dependencies = [
 
 [[package]]
 name = "near-epoch-manager"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "borsh",
  "itertools 0.14.0",
@@ -3843,8 +3753,8 @@ dependencies = [
 
 [[package]]
 name = "near-external-storage"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "anyhow",
  "futures",
@@ -3860,8 +3770,8 @@ dependencies = [
 
 [[package]]
 name = "near-fmt"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "near-primitives-core",
 ]
@@ -3878,8 +3788,8 @@ dependencies = [
 
 [[package]]
 name = "near-indexer"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "anyhow",
  "near-async",
@@ -3901,8 +3811,8 @@ dependencies = [
 
 [[package]]
 name = "near-indexer-primitives"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "near-primitives",
  "serde",
@@ -3910,8 +3820,8 @@ dependencies = [
 
 [[package]]
 name = "near-jsonrpc"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "axum",
  "bs58 0.4.0",
@@ -3941,8 +3851,8 @@ dependencies = [
 
 [[package]]
 name = "near-jsonrpc-client-internal"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "futures",
  "near-jsonrpc-primitives",
@@ -3955,8 +3865,8 @@ dependencies = [
 
 [[package]]
 name = "near-jsonrpc-primitives"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "arbitrary",
  "near-chain-configs",
@@ -3974,7 +3884,7 @@ dependencies = [
 
 [[package]]
 name = "near-lake"
-version = "1.0.0-2.15.0"
+version = "1.0.0-2.15.1"
 dependencies = [
  "actix",
  "anyhow",
@@ -3983,7 +3893,7 @@ dependencies = [
  "clap",
  "dotenv",
  "futures",
- "http 1.6.0",
+ "http",
  "humantime",
  "near-async",
  "near-client",
@@ -4007,8 +3917,8 @@ dependencies = [
 
 [[package]]
 name = "near-mainnet-res"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "near-chain-configs",
  "serde_json",
@@ -4016,8 +3926,8 @@ dependencies = [
 
 [[package]]
 name = "near-network"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "anyhow",
  "arc-swap",
@@ -4059,8 +3969,8 @@ dependencies = [
 
 [[package]]
 name = "near-o11y"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "base64 0.21.7",
  "clap",
@@ -4082,8 +3992,8 @@ dependencies = [
 
 [[package]]
 name = "near-parameters"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "borsh",
  "enum-map",
@@ -4100,8 +4010,8 @@ dependencies = [
 
 [[package]]
 name = "near-pool"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "borsh",
  "near-crypto",
@@ -4112,8 +4022,8 @@ dependencies = [
 
 [[package]]
 name = "near-primitives"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "arbitrary",
  "base64 0.21.7",
@@ -4154,8 +4064,8 @@ dependencies = [
 
 [[package]]
 name = "near-primitives-core"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "arbitrary",
  "base64 0.21.7",
@@ -4176,8 +4086,8 @@ dependencies = [
 
 [[package]]
 name = "near-runtime"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "ahash 0.8.16",
  "borsh",
@@ -4203,13 +4113,13 @@ dependencies = [
 
 [[package]]
 name = "near-schema-checker-core"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 
 [[package]]
 name = "near-schema-checker-lib"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "near-schema-checker-core",
  "near-schema-checker-macro",
@@ -4217,18 +4127,18 @@ dependencies = [
 
 [[package]]
 name = "near-schema-checker-macro"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 
 [[package]]
 name = "near-stdx"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 
 [[package]]
 name = "near-store"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "ahash 0.8.16",
  "anyhow",
@@ -4278,8 +4188,8 @@ dependencies = [
 
 [[package]]
 name = "near-telemetry"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "futures",
  "near-async",
@@ -4292,8 +4202,8 @@ dependencies = [
 
 [[package]]
 name = "near-time"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "parking_lot 0.12.5",
  "serde",
@@ -4313,8 +4223,8 @@ dependencies = [
 
 [[package]]
 name = "near-vm-runner"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "anyhow",
  "blst",
@@ -4358,8 +4268,8 @@ dependencies = [
 
 [[package]]
 name = "nearcore"
-version = "2.15.0"
-source = "git+https://github.com/near/nearcore?tag=2.15.0#ea59f603db8e9d5abcca78a1c653bd57d1dc50de"
+version = "2.15.1"
+source = "git+https://github.com/near/nearcore?tag=2.15.1#0ab5f38eaba841d355dcba4d4878ed5492eb894f"
 dependencies = [
  "anyhow",
  "borsh",
@@ -4590,15 +4500,15 @@ dependencies = [
  "futures-channel",
  "futures-core",
  "futures-util",
- "http 1.6.0",
+ "http",
  "http-body-util",
  "humantime",
- "hyper 1.13.0",
+ "hyper",
  "itertools 0.14.0",
  "parking_lot 0.12.5",
  "percent-encoding",
  "quick-xml 0.39.4",
- "rand 0.10.4",
+ "rand 0.10.5",
  "reqwest 0.12.28",
  "ring",
  "rustls-pki-types",
@@ -4699,7 +4609,7 @@ version = "0.32.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9966929966d17620d7c316c643ba62631826e10021409357772d5eea84f62c35"
 dependencies = [
- "http 1.6.0",
+ "http",
  "opentelemetry",
  "opentelemetry-proto",
  "opentelemetry_sdk",
@@ -5198,8 +5108,8 @@ dependencies = [
  "quinn-proto",
  "quinn-udp",
  "rustc-hash",
- "rustls 0.23.48",
- "socket2 0.6.5",
+ "rustls",
+ "socket2",
  "thiserror 2.0.21",
  "tokio",
  "tracing",
@@ -5216,11 +5126,11 @@ dependencies = [
  "bytes",
  "getrandom 0.4.4",
  "lru-slab",
- "rand 0.10.4",
+ "rand 0.10.5",
  "rand_pcg",
  "ring",
  "rustc-hash",
- "rustls 0.23.48",
+ "rustls",
  "rustls-pki-types",
  "slab",
  "thiserror 2.0.21",
@@ -5238,7 +5148,7 @@ dependencies = [
  "cfg_aliases",
  "libc",
  "once_cell",
- "socket2 0.6.5",
+ "socket2",
  "tracing",
  "windows-sys 0.61.2",
 ]
@@ -5294,9 +5204,9 @@ dependencies = [
 
 [[package]]
 name = "rand"
-version = "0.10.4"
+version = "0.10.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11"
+checksum = "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7"
 dependencies = [
  "chacha20",
  "getrandom 0.4.4",
@@ -5518,12 +5428,12 @@ dependencies = [
  "bytes",
  "futures-core",
  "futures-util",
- "h2 0.4.21",
- "http 1.6.0",
- "http-body 1.1.0",
+ "h2",
+ "http",
+ "http-body",
  "http-body-util",
- "hyper 1.13.0",
- "hyper-rustls 0.27.10",
+ "hyper",
+ "hyper-rustls",
  "hyper-tls",
  "hyper-util",
  "js-sys",
@@ -5532,7 +5442,7 @@ dependencies = [
  "percent-encoding",
  "pin-project-lite",
  "quinn",
- "rustls 0.23.48",
+ "rustls",
  "rustls-native-certs",
  "rustls-pki-types",
  "serde",
@@ -5541,7 +5451,7 @@ dependencies = [
  "sync_wrapper",
  "tokio",
  "tokio-native-tls",
- "tokio-rustls 0.26.6",
+ "tokio-rustls",
  "tokio-util",
  "tower",
  "tower-http",
@@ -5565,12 +5475,12 @@ dependencies = [
  "futures-channel",
  "futures-core",
  "futures-util",
- "h2 0.4.21",
- "http 1.6.0",
- "http-body 1.1.0",
+ "h2",
+ "http",
+ "http-body",
  "http-body-util",
- "hyper 1.13.0",
- "hyper-rustls 0.27.10",
+ "hyper",
+ "hyper-rustls",
  "hyper-tls",
  "hyper-util",
  "js-sys",
@@ -5580,7 +5490,7 @@ dependencies = [
  "percent-encoding",
  "pin-project-lite",
  "quinn",
- "rustls 0.23.48",
+ "rustls",
  "rustls-pki-types",
  "rustls-platform-verifier",
  "serde",
@@ -5589,7 +5499,7 @@ dependencies = [
  "sync_wrapper",
  "tokio",
  "tokio-native-tls",
- "tokio-rustls 0.26.6",
+ "tokio-rustls",
  "tower",
  "tower-http",
  "tower-service",
@@ -5677,7 +5587,7 @@ dependencies = [
  "futures",
  "hex",
  "hmac 0.12.1",
- "http 1.6.0",
+ "http",
  "log",
  "maybe-async",
  "md5",
@@ -5751,18 +5661,6 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.21.12"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3f56a14d1f48b391359b22f731fd4bd7e43c97f3c50eee276f3aa09c94784d3e"
-dependencies = [
- "log",
- "ring",
- "rustls-webpki 0.101.7",
- "sct",
-]
-
-[[package]]
-name = "rustls"
 version = "0.23.48"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
@@ -5772,7 +5670,7 @@ dependencies = [
  "once_cell",
  "ring",
  "rustls-pki-types",
- "rustls-webpki 0.103.17",
+ "rustls-webpki",
  "subtle",
  "zeroize",
 ]
@@ -5810,10 +5708,10 @@ dependencies = [
  "jni",
  "log",
  "once_cell",
- "rustls 0.23.48",
+ "rustls",
  "rustls-native-certs",
  "rustls-platform-verifier-android",
- "rustls-webpki 0.103.17",
+ "rustls-webpki",
  "security-framework",
  "security-framework-sys",
  "webpki-root-certs",
@@ -5825,16 +5723,6 @@ name = "rustls-platform-verifier-android"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "eec689c0bc40ff2458a5977b6619cb718087084a18e02a131c599b62d05e1a5f"
-
-[[package]]
-name = "rustls-webpki"
-version = "0.101.7"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8b6275d1ee7a1cd780b64aca7726599a1dbc893b1e64144529e55c3c2f745765"
-dependencies = [
- "ring",
- "untrusted 0.9.0",
-]
 
 [[package]]
 name = "rustls-webpki"
@@ -5899,12 +5787,9 @@ dependencies = [
 
 [[package]]
 name = "schannel"
-version = "0.1.30"
+version = "0.1.31"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9cb23c424d8ee841bb4d813677ca237e2a610067d594fec130f87d6093495ab5"
-dependencies = [
- "windows-sys 0.61.2",
-]
+checksum = "9d6a5ee0111f29595ffb95fc780133e0761a4482075b081b45b35a75aa526078"
 
 [[package]]
 name = "schemars"
@@ -5935,16 +5820,6 @@ name = "scopeguard"
 version = "1.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49"
-
-[[package]]
-name = "sct"
-version = "0.7.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "da046153aa2352493d6cb7da4b6e5c0c057d8a1d0a9aa8560baffdd945acd414"
-dependencies = [
- "ring",
- "untrusted 0.9.0",
-]
 
 [[package]]
 name = "sec1"
@@ -6010,9 +5885,9 @@ checksum = "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd"
 
 [[package]]
 name = "serde"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+checksum = "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
 dependencies = [
  "serde_core",
  "serde_derive",
@@ -6020,18 +5895,18 @@ dependencies = [
 
 [[package]]
 name = "serde_core"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+checksum = "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
 dependencies = [
  "serde_derive",
 ]
 
 [[package]]
 name = "serde_derive"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+checksum = "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -6108,7 +5983,7 @@ dependencies = [
  "indexmap 1.9.3",
  "indexmap 2.14.2",
  "jiff 0.2.46",
- "jiff 1.1.0",
+ "jiff 1.1.1",
  "schemars 0.9.0",
  "schemars 1.2.3",
  "serde_core",
@@ -6255,11 +6130,10 @@ dependencies = [
 
 [[package]]
 name = "simd_cesu8"
-version = "1.2.0"
+version = "1.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "11031e251abf8611c80f460e19dbdeb54a66db918e49c65a7065b46ac7aec520"
+checksum = "51d61a816cde498a2e06c57cadc42c3f2f149eadcaf9e18ab388d4190d683873"
 dependencies = [
- "rustc_version",
  "simdutf8",
 ]
 
@@ -6293,16 +6167,6 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.119",
-]
-
-[[package]]
-name = "socket2"
-version = "0.5.10"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e22376abed350d73dd1cd119b57ffccad95b4e585a7cda43e286245ce23c0678"
-dependencies = [
- "libc",
- "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -6580,7 +6444,7 @@ dependencies = [
  "etcetera",
  "ferroid",
  "futures",
- "http 1.6.0",
+ "http",
  "itertools 0.14.0",
  "log",
  "memchr",
@@ -6754,7 +6618,7 @@ dependencies = [
  "parking_lot 0.12.5",
  "pin-project-lite",
  "signal-hook-registry",
- "socket2 0.6.5",
+ "socket2",
  "tokio-macros",
  "windows-sys 0.61.2",
 ]
@@ -6782,21 +6646,11 @@ dependencies = [
 
 [[package]]
 name = "tokio-rustls"
-version = "0.24.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c28327cf380ac148141087fbfb9de9d7bd4e84ab5d2c28fbc911d753de8a7081"
-dependencies = [
- "rustls 0.21.12",
- "tokio",
-]
-
-[[package]]
-name = "tokio-rustls"
 version = "0.26.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c9cc2678c2cdd569ef8215e2afd7954ada2ae20b4fdd2c5fe6139a3b02d105db"
 dependencies = [
- "rustls 0.23.48",
+ "rustls",
  "tokio",
 ]
 
@@ -6865,16 +6719,16 @@ dependencies = [
  "axum",
  "base64 0.22.1",
  "bytes",
- "h2 0.4.21",
- "http 1.6.0",
- "http-body 1.1.0",
+ "h2",
+ "http",
+ "http-body",
  "http-body-util",
- "hyper 1.13.0",
+ "hyper",
  "hyper-timeout",
  "hyper-util",
  "percent-encoding",
  "pin-project",
- "socket2 0.6.5",
+ "socket2",
  "sync_wrapper",
  "tokio",
  "tokio-stream",
@@ -6935,8 +6789,8 @@ dependencies = [
  "bitflags 2.13.2",
  "bytes",
  "futures-util",
- "http 1.6.0",
- "http-body 1.1.0",
+ "http",
+ "http-body",
  "http-body-util",
  "pin-project-lite",
  "tower",
@@ -7081,9 +6935,9 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
 name = "unicode-segmentation"
-version = "1.13.3"
+version = "1.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8"
+checksum = "8d309bcbf7a8c8c9b320728bfe9b8c49c0f177e26fd5bff47528db4cb7df8ddc"
 
 [[package]]
 name = "unicode-width"
@@ -7130,7 +6984,7 @@ dependencies = [
  "base64 0.23.1",
  "log",
  "percent-encoding",
- "rustls 0.23.48",
+ "rustls",
  "rustls-pki-types",
  "ureq-proto",
  "utf8-zero",
@@ -7143,7 +6997,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cab9375d563e483ef4fa1268fbd7c0fefc0e39598920872e1e7eff4f05210b57"
 dependencies = [
  "base64 0.23.1",
- "http 1.6.0",
+ "http",
  "httparse",
  "log",
 ]
